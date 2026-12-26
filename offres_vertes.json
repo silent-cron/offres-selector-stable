@@ -1,8 +1,8 @@
 {
-  "generated_at": "25/12/2026 18:03",
-  "total": 507,
-  "vertes": 378,
-  "bleues": 129,
+  "generated_at": "26/12/2026 07:03",
+  "total": 501,
+  "vertes": 375,
+  "bleues": 126,
   "retention_days": 30,
   "offres": [
     {
@@ -20,8 +20,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -38,8 +38,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 2,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 3,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -56,8 +56,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -74,8 +74,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -92,8 +92,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -110,8 +110,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -128,8 +128,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -146,8 +146,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -164,8 +164,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -182,8 +182,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -200,8 +200,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -218,8 +218,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -235,7 +235,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -253,8 +253,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -271,8 +271,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -289,7 +289,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-24"
     },
     {
@@ -307,7 +307,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-24"
     },
     {
@@ -325,8 +325,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -342,7 +342,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-17"
     },
     {
@@ -360,8 +360,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -378,8 +378,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -396,8 +396,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 11,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 12,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -413,7 +413,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-14"
     },
     {
@@ -431,8 +431,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 12,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 13,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -448,7 +448,7 @@
       "domaine": "BIM",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -465,7 +465,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -482,7 +482,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -499,7 +499,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -517,7 +517,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 13,
+      "jours_anciennete": 14,
       "first_seen": "2026-12-21"
     },
     {
@@ -535,8 +535,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 14,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 15,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -553,8 +553,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -571,8 +571,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 16,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 17,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -588,7 +588,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-09"
     },
     {
@@ -605,7 +605,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-09"
     },
     {
@@ -623,7 +623,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-09"
     },
     {
@@ -641,8 +641,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 18,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 19,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -659,7 +659,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 18,
+      "jours_anciennete": 19,
       "first_seen": "2026-12-09"
     },
     {
@@ -676,7 +676,7 @@
       "domaine": "BIM",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -694,8 +694,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -712,8 +712,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -730,7 +730,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 22,
+      "jours_anciennete": 23,
       "first_seen": "2026-12-13"
     },
     {
@@ -748,8 +748,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 23,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 24,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -766,7 +766,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 23,
+      "jours_anciennete": 24,
       "first_seen": "2026-12-18"
     },
     {
@@ -784,7 +784,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 23,
+      "jours_anciennete": 24,
       "first_seen": "2026-12-14"
     },
     {
@@ -801,7 +801,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 26,
+      "jours_anciennete": 27,
       "first_seen": "2026-11-29"
     },
     {
@@ -819,7 +819,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-12-04"
     },
     {
@@ -837,7 +837,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 28,
+      "jours_anciennete": 29,
       "first_seen": "2026-12-13"
     },
     {
@@ -855,8 +855,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 29,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 30,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -873,7 +873,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-12-18"
     },
     {
@@ -890,7 +890,7 @@
       "domaine": "RESTO",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-11-26"
     },
     {
@@ -908,7 +908,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-23"
     },
     {
@@ -926,7 +926,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-10"
     },
     {
@@ -944,7 +944,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 35,
+      "jours_anciennete": 36,
       "first_seen": "2026-12-17"
     },
     {
@@ -962,7 +962,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 38,
+      "jours_anciennete": 39,
       "first_seen": "2026-12-09"
     },
     {
@@ -980,7 +980,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-14"
     },
     {
@@ -998,7 +998,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-10"
     },
     {
@@ -1016,7 +1016,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 41,
+      "jours_anciennete": 42,
       "first_seen": "2026-12-18"
     },
     {
@@ -1034,7 +1034,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 42,
+      "jours_anciennete": 43,
       "first_seen": "2026-12-23"
     },
     {
@@ -1052,8 +1052,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · entreprise cible",
-      "jours_anciennete": 45,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 46,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1070,8 +1070,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 46,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 47,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1088,7 +1088,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-11"
     },
     {
@@ -1106,7 +1106,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 51,
+      "jours_anciennete": 52,
       "first_seen": "2026-12-09"
     },
     {
@@ -1124,26 +1124,8 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 51,
+      "jours_anciennete": 52,
       "first_seen": "2026-12-05"
-    },
-    {
-      "source": "France Travail",
-      "id": "215RDGV",
-      "titre": "Serveur / Serveuse (H/F)",
-      "entreprise": "GONZAGUE LYON 1",
-      "ville": "69 - LYON 07",
-      "contrat": "CDI",
-      "salaire": "",
-      "description": "Restaurant Le Gonzague Burger Lyon recherche un ou une serveuse.\n\nMissions :\n- Accueil clients\n- Service à table\n- Personne dynamique ayant l'esprit d'équipe\n- Flexibilité et adaptabilité\n- Sens des responsabilités\n- Rapidité d'exécution\n- Estimation des commandes et matières premières\n- Familiarisation aux ratios nourriture\nVous avez une bonne capacité d'adaptation, de la rigueur, le sens de l'organisation, le respect des consignes, la gestion des priorités, le respect des clients, l'esprit d'initiative.\n\nVous devez être autonome- \nDIMANCHE ET LUNDI MIDIS ET SOIRS\n\nHoraires du midi : 10h -14h \nHoraires du soir : 18h - 23h environ\n\n",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215RDGV",
-      "date": "2026-10-26",
-      "domaine": "RESTO",
-      "email_contact": "",
-      "niveau": 1,
-      "raison": "CDI restauration",
-      "jours_anciennete": 60,
-      "first_seen": "2026-11-25"
     },
     {
       "source": "France Travail",
@@ -1160,7 +1142,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "CDI restauration",
-      "jours_anciennete": 73,
+      "jours_anciennete": 74,
       "first_seen": "2026-12-09"
     },
     {
@@ -1178,7 +1160,7 @@
       "email_contact": "",
       "niveau": 1,
       "raison": "BIM/Revit dans titre · CDI",
-      "jours_anciennete": 77,
+      "jours_anciennete": 78,
       "first_seen": "2026-12-15"
     },
     {
@@ -1191,12 +1173,12 @@
       "salaire": "nan",
       "description": "**Qui sommes-nous ?**  \n  \nGSE, filiale de Goldbeck, est un contractant global qui conçoit et construit des bâtiments d’entreprises (logistique, data center, industrie, tertiaire, parking). Avec plus de 750 collaborateurs, nous allions la solidité d’un groupe européen et l’agilité d’une entreprise à taille humaine.\n\n**Notre force ?** La diversité de nos projets, l’autonomie donnée à chacun et un véritable esprit d’équipe. Chez GSE, vous trouverez une culture de confiance, de liberté d’action et de partage, où les parcours sont valorisés et les évolutions encouragées.\n\n**Entreprise à mission**, GSE inscrit le développement durable au cœur de ses actions, avec une raison d’être claire : *\"Concevoir et bâtir dans le respect de la nature, se développer en étant au service des territoires, prospérer en prenant soin de l’humain.\"*\n\nRejoindre GSE, c’est participer à des projets ambitieux et innovants, tout en évoluant dans un environnement où l’on se sent bien…\n\n**Vos avantages** à travailler avec nous :\n\n* **Avantages financiers :** salaire sur 13 mois, primes (objectifs, déplacements…), participation et intéressement, mutuelle familiale 100 % pris en charge, Carte Tickets Restaurant, Forfait mobilité, CSE dynamique.\n* **Projets variés et stimulants :** logistique, data center, industrie, rénovation, multi-niveaux et plus encore.\n* **Mécénat de compétences** : 4 demi-journées par an et par collaborateur accordées pour des actions sociales locales // Des missions humanitaires en France et à l’étranger avec GSE Foundation\n\nNous ne pratiquons pas l’écriture inclusive, pour autant tous nos postes se déclinent au féminin !\n\nRattaché au service Conception / Synthèse / BIM, vous participez à la conception et à la modélisation de projets de data centers, de la phase études jusqu'à la livraison des bâtiments. Vous contribuez à la qualité technique des projets en assurant la production des plans et maquettes numériques ainsi que la coordination entre les différents corps d'état. Vous intégrerez une équipe BIM expérimentée et collaborative, et interviendrez sur des projets techniques variés et stimulants.\n\n### **Vos principales missions :**\n\n* **Conception & modélisation BIM** : réaliser et mettre à jour les plans et maquettes numériques 2D/3D sur Revit et AutoCAD, de la phase pré-signature jusqu'à la livraison.\n* **Production de documents techniques** : élaborer les plans d'architecture, les plans tous corps d'état et les détails nécessaires à la réalisation des travaux.\n* **Synthèse & coordination technique** : assurer la coordination entre les différents corps d'état, identifier les conflits techniques et rechercher des solutions avec les équipes projets.\n* **Contrôle & validation** : vérifier les plans des bureaux d'études et des entreprises et garantir leur cohérence avec les exigences du projet.\n* **Développement des usages BIM** : réaliser des extractions graphiques et quantitatives et contribuer à l'amélioration des outils et méthodes du service.\n\n**Deux postes à pourvoir immédiatement en CDI, basés à Lyon ou Paris.**\n\nTitulaire d'une formation **Bac+2 minimum dans le domaine du génie civil, architecture ou bâtiment**, vous justifiez d'une expérience d'au moins **5 ans en tant que Projeteur sur des bâtiments industriels**, dont **2 ans minimum dans le BIM**.\n\nVous maîtrisez **Revit et AutoCAD**, notamment pour la modélisation, la production de plans et la synthèse architecturale.\n\nRigoureux, organisé et méthodique, vous faites preuve d'autonomie et d'initiative. Doté d'un bon relationnel, vous appréciez le travail en équipe et la coordination avec des interlocuteurs variés.\n\nLa maîtrise de l'anglais est souhaitée.\n\nChez GSE, nous avons à cœur de promouvoir l'égalité des chances en adoptant une politique en faveur de la diversité, de l'égalité professionnelle et de l'emploi des personnes en situation de handicap.",
       "url": "https://fr.indeed.com/viewjob?jk=8bf5d6a9b25c323c",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "BIM",
       "niveau": 2,
       "raison": "BIM/Revit dans titre",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1208,12 +1190,12 @@
       "salaire": "45000.0",
       "description": "**Qui sommes-nous ?**  \n  \nGSE, filiale de Goldbeck, est un contractant global qui conçoit et construit des bâtiments d’entreprises (logistique, data center, industrie, tertiaire, parking). Avec plus de 750 collaborateurs, nous allions la solidité d’un groupe européen et l’agilité d’une entreprise à taille humaine.\n\n**Notre force ?** La diversité de nos projets, l’autonomie donnée à chacun et un véritable esprit d’équipe. Chez GSE, vous trouverez une culture de confiance, de liberté d’action et de partage, où les parcours sont valorisés et les évolutions encouragées.\n\n**Entreprise à mission**, GSE inscrit le développement durable au cœur de ses actions, avec une raison d’être claire : *\"Concevoir et bâtir dans le respect de la nature, se développer en étant au service des territoires, prospérer en prenant soin de l’humain.\"*\n\nRejoindre GSE, c’est participer à des projets ambitieux et innovants, tout en évoluant dans un environnement où l’on se sent bien…\n\n**Vos avantages** à travailler avec nous :\n\n* **Avantages financiers :** salaire sur 13 mois, primes (objectifs, déplacements…), participation et intéressement, mutuelle familiale 100 % pris en charge, Carte Tickets Restaurant, Forfait mobilité, CSE dynamique.\n* **Projets variés et stimulants :** logistique, data center, industrie, rénovation, multi-niveaux et plus encore.\n* **Mécénat de compétences** : 4 demi-journées par an et par collaborateur accordées pour des actions sociales locales // Des missions humanitaires en France et à l’étranger avec GSE Foundation\n\n*Nous ne pratiquons pas l’écriture inclusive, pour autant tous nos postes se déclinent au féminin !*\n\nAu sein du service Conception / Synthèse / BIM, vous assurez le pilotage du processus BIM et de la synthèse architecturale et technique sur des projets de data centers à forte technicité. Véritable référent, vous garantissez la qualité des maquettes numériques, la coordination des différents corps d'état et la cohérence des études, de la conception jusqu'à la réalisation.\n\n### **Vos principales missions :**\n\n* **Pilotage BIM** : définir et déployer la stratégie BIM des projets, structurer les processus collaboratifs et accompagner les équipes dans la production et la coordination des maquettes numériques.\n* **Synthèse architecturale et technique** : piloter la synthèse tous corps d'état (TCE), identifier les conflits techniques et coordonner leur résolution avec les différents intervenants.\n* **Coordination des études** : garantir la cohérence des maquettes, anticiper les interfaces entre disciplines et contribuer à l'optimisation des solutions techniques.\n* **Suivi en phase réalisation** : assurer la coordination entre les équipes études et travaux, arbitrer les problématiques techniques et veiller à la faisabilité des solutions sur chantier.\n* **Management & coordination** : animer les différents acteurs du projet, piloter les échanges techniques et garantir le respect des exigences BIM et des objectifs de synthèse.\n\n**Deux postes à pourvoir immédiatement en CDI, basés à Lyon ou Paris.**\n\nUne présence sur chantier d'au moins 3 jours par semaine est indispensable pour assurer la coordination technique des projets.\n\n**Vous êtes diplômé Ingénieur ou Architecte**. Vous justifiez d'une **expérience confirmée en BIM Management et en pilotage de synthèse architecturale et technique** sur des projets complexes, idéalement dans le secteur des data centers ou des bâtiments industriels.\n\nVous maîtrisez les processus BIM, la coordination des maquettes numériques et la gestion des interfaces techniques entre les différents corps d'état. Vous possédez une excellente maîtrise des outils **Revit, Navisworks** et des environnements collaboratifs.\n\nAutonome, rigoureux et doté d'un véritable leadership, vous savez fédérer les différents intervenants, anticiper les problématiques techniques et proposer des solutions adaptées.\n\nLa maîtrise de l'anglais est indispensable.\n\nChez GSE, nous avons à cœur de promouvoir l'égalité des chances en adoptant une politique en faveur de la diversité, de l'égalité professionnelle et de l'emploi des personnes en situation de handicap.",
       "url": "https://fr.indeed.com/viewjob?jk=dd518f8eac43246c",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "BIM",
       "niveau": 2,
       "raison": "BIM/Revit dans titre",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1225,12 +1207,29 @@
       "salaire": "",
       "description": "**À propos du poste**\n\nNotre bureau d’étude, Creahome Ingénierie, composé d’ingénieurs, dessinateurs et projeteurs calculateurs est spécialisé dans le métier des structures de l’ingénierie et du calcul béton, métal et bois plus précisément l’**expertise technique, les marchés publics ainsi que l’exécution**.\n\nDans le cadre de notre développement d’activités, nous recrutons un/une dessinateur projeteur structure pour rejoindre notre équipe jeune et dynamique. En tant que professionnel(le) spécialisé(e) dans la conception de structures, vous serez responsable de réaliser des dessins techniques précis et conformes aux normes en vigueur, afin de soutenir nos projets de construction et d’ingénierie dans le neuf et la réhabilitation. Vous travaillerez en étroite collaboration avec les ingénieurs et les autres acteurs du projet pour assurer la faisabilité et la qualité des réalisations.\n\nVous aurez pour **missions** :\n\n- La réalisation de plans 3D, coffrages et armatures en collaboration avec l’ingénieur structure.\n\n- La gestion de projet pour l’étude structure nécessitant la coordination avec les corps d’états secondaires, la collaboration et échange avec l’architecte, la relation directe avec le client\n\n- Etudes phase AVP, PRO, DCE, EXE, DIAGNOSTIC.\n\n- Collaborer avec les équipes d’ingénierie pour assurer la cohérence entre les dessins et les spécifications techniques.\n\n- Vérifier la conformité des plans avec les normes en vigueur.\n\n**Profil recherché**\n\n- Niveau Bac + 2 souhaité\n\n- Expérience souhaitée\n\n- Maîtrise des logiciels de dessins tels que AutoCAD, Revit\n\n- Connaissances techniques sur le bâtiment et plus particulièrement le gros œuvre, charpente bois et métal.\n\n- Capacité à interpréter rapidement les cahiers des charges et à produire des plans précis et clairs.\n\n- Esprit d’équipe, rigueur et sens du détail sont essentiels pour réussir dans ce poste. Nous offrons un environnement stimulant où votre expertise technique sera valorisée. Si vous souhaitez contribuer à des projets innovants tout en développant vos compétences professionnelles, n’hésitez pas à postuler dès maintenant.\n\n**Rémunération :** Selon le profil\n\n**Localisation** du poste :\n\n· **Agence LYON**\n\nType d'emploi : Temps plein, CDI\n\nFormation:\n\n* Baccalauréat / Niveau bac (Requis)\n\nLangue:\n\n* Français (Requis)\n\nLieu du poste : En présentiel",
       "url": "https://fr.indeed.com/viewjob?jk=fab9a17f8ce2c522",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
+    },
+    {
+      "source": "Indeed",
+      "id": "8c90a9a4e343",
+      "titre": "MERCURE CHATEAU PERRACHE SERVEUR(SE)",
+      "entreprise": "Mercure Lyon Centre Chateau Perrache",
+      "ville": "Lyon, ARA, France",
+      "contrat": "fulltime",
+      "salaire": "",
+      "description": "**Envie de travailler dans un lieu qui sort de l'ordinaire ?**\n\nBienvenue au **Mercure Lyon Centre Château Perrache**, un hôtel emblématique situé en plein cœur de Lyon !\n\n✨ Un bâtiment classé Monument Historique, au charme Art nouveau, qui offre un cadre de travail unique.\n\nUn hôtel de 120 chambres, avec 600 m² d'espaces de séminaires, un restaurant, un bar, un espace fitness et un garage.\n\nUne clientèle variée, entre voyageurs d'affaires, touristes et événements professionnels, qui fait de chaque journée une nouvelle expérience !\n\n**Nous recherchons un(e) serveur(se) pour rejoindre notre équipe restauration !**\n\nVous aimez le contact client, le travail en équipe et les journées qui ne se ressemblent pas ?\n\n**Alors, venez écrire la suite de l'histoire du Château Perrache avec nous !**\n\nAvantages :\n\n* 13 ème mois menualisé\n* Remboursement des transports à 50%\n\nAu Château Perrache, chaque client mérite une attention particulière et chaque service est l'occasion de faire la différence !\n\nAu quotidien, vous aurez à cœur de :\n\n* **Accueillir nos clients avec le sourire** et les installer pour qu'ils se sentent immédiatement les bienvenus.\n* ️ **Prendre les commandes et assurer un service attentionné**, en lien avec notre équipe en cuisine.\n* **Partager vos conseils et vos coups de cœur** sur notre carte, nos plats et nos vins.\n* ✨ **Soigner chaque détail**, de la mise en place des tables à la présentation des plats et boissons.\n* **Gérer les encaissements** avec rigueur et assurer une clôture de caisse précise.\n* **Veiller à la propreté des espaces et au respect des règles d'hygiène et de sécurité.**\n* **Jouer collectif !** Travailler main dans la main avec vos collègues pour garantir un service fluide et une belle ambiance.\n\n**Votre objectif ? Que chaque client reparte avec le sourire et l'envie de revenir !**\n\nAu Château Perrache, nous recherchons avant tout **une personnalité, un sourire et l'envie de bien faire !**\n\n* ️ **Vous avez 1 à 2 ans d'expérience en restauration ?** Super ! Vous débutez mais vous êtes motivé(e) et avez envie d'apprendre ? On est aussi intéressés !\n* **Vous aimez le contact client** et avez naturellement le sens de l'accueil et du service.\n* **Vous avez l'esprit d'équipe** et aimez travailler dans une ambiance dynamique.\n* + **Vous savez garder le rythme**, vous organiser et gérer les priorités, même pendant les coups de feu !\n* ✨ **Vous avez le souci du détail** et aimez le travail bien fait.\n* **Vous communiquez facilement**, aussi bien avec les clients qu'avec vos collègues.\n* **Vous connaissez les règles d'hygiène et de sécurité**, ou êtes prêt(e) à les apprendre.\n* **Vous avez une présentation soignée** et une attitude professionnelle.\n\n**Et surtout, vous avez de l'énergie, de la bonne humeur et l'envie de faire plaisir !**\n\n**Pas besoin d'un CV parfait pour nous rejoindre. Votre motivation et votre personnalité peuvent faire toute la différence !**",
+      "url": "https://fr.indeed.com/viewjob?jk=466aab72da094c0e",
+      "date": "2026-12-26",
+      "domaine": "RESTO",
+      "niveau": 2,
+      "raison": "Serveur/se / chef de rang",
+      "jours_anciennete": 0,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1242,12 +1241,12 @@
       "salaire": "2400.0",
       "description": "Pour notre nouveau restaurant, nous sommes à la recherche d'un chef de rang H/F ayant des bases solides avec au moins 3/4 ans d'expériences. Le poste est à pourvoir ***tout de suite !***\n\n**EVOLUTION au poste ASSISTANT MANAGER !!**\n\nTu es chargé(e) de :  \n- l'accueil des clients  \n- de la prise de commandes  \n- de la réalisation du service au bar  \n- La connaissance des vins serait un plus\n\nNous souhaitons surtout nous entourer de personnes passionnées par leur métier.\n\nHoraire : **39h par semaine, avec coupures. 2 jours et demi de repos. ( 1900€ nets + pourboires )**\n\nProfil souhaité: Nous recherchons une personne motivée et ambitieuse, sachant travailler en équipe, et qui présente bien.\n\nVous devrez être bien organiser, et indépendant dans vos tâches.\n\nNous te demanderons de la rigueur, l'organisation et de l'écoute !\n\nSi tu remplis tous ses critères alors POSTULE et rejoins notre équipe !\n\nRémunération : à partir de 2 400,00€ par mois\n\nAvantages :\n\n* Prise en charge du transport quotidien\n* Réductions tarifaires\n* Restaurant d'entreprise\n\nCapacité à faire le trajet ou à déménager:\n\n* 69004 Lyon 4e: Faire le trajet sans problème ou prévoir un déménagement avant de prendre son poste (Optionnel)\n\nExpérience:\n\n* chef de rang: 3 ans (Requis)\n\nLieu du poste : En présentiel",
       "url": "https://fr.indeed.com/viewjob?jk=567218656c45124f",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1259,12 +1258,12 @@
       "salaire": "2320.0",
       "description": "**Boscolo Hôtel & Spa Lyon 5★ - Lyon**\n\nL’excellence de l’hospitalité italienne au cœur de Lyon\n\nDepuis plus de 40 ans, Boscolo Collection incarne l’élégance italienne, le raffinement et l’excellence du service dans l’univers de l’hôtellerie de luxe.\n\nDans le cadre du développement du Boscolo Hôtel & Spa Lyon 5★, nous recherchons **un chef de rang/ barman (h/f)** passionné(e) et capable de contribuer activement à l’expérience d’exception offerte à nos clients.\n\nVéritable ambassadeur(rice) de l’établissement, vous contribuez à offrir à chaque client une expérience personnalisée, à la hauteur des standards d’excellence de notre maison.\n\nÀ ce titre, vous :\n\n* Accueillez et accompagnez les clients tout au long de leur expérience, prenez leurs commandes et veillez à la qualité du service.\n* Assurez la transmission des commandes en cuisine et coordonnez efficacement le service entre la salle et les équipes de cuisine.\n* Contrôlez la conformité et la présentation des plats avant leur service, dans le respect des standards de l'établissement.\n* Préparez et réalisez les boissons, cocktails et autres créations à la carte, dans le respect des fiches techniques et des standards de l'établissement.\n* Assurez la mise en place, l'approvisionnement et la bonne tenue du bar.\n* Participez aux mises en place du restaurant et des espaces de réception, notamment les salles de réunion.\n* Assurez le service en chambre (room service) dans le respect des exigences de qualité et de discrétion propres à l'hôtellerie de luxe.\n* Assurez le suivi de la facturation et procédez aux encaissements.\n* Veillez à l'application des procédures opérationnelles ainsi qu'au respect des règles d'hygiène et de sécurité.\n* Contribuez au développement du chiffre d'affaires en valorisant la carte et en proposant des ventes additionnelles adaptées aux attentes de la clientèle.\n\n**Profil recherché :**\n\n* Vous justifiez d'une expérience réussie d'au moins **2 ans sur un poste similaire**.\n* Vous avez impérativement évolué dans un établissement hôtelier ou de restauration haut de gamme.\n* Vous possédez un excellent sens du service et savez anticiper les attentes d'une clientèle exigeante.\n* Vous maîtrisez le français et disposez d'un niveau d'anglais opérationnel.\n* Vous faites preuve de dynamisme, de réactivité et d'un bon esprit d'équipe.\n* Vous présentez une attitude et une présentation soignées.\n\n**Ce que nous vous offrons :**\n\n* L’opportunité d’évoluer au sein d’un établissement 5★ reconnu.\n* Un environnement de travail élégant et stimulant.\n* Une culture d’entreprise portée par les valeurs italiennes de convivialité, d’excellence et de passion.\n* Des perspectives d’évolution au sein du groupe Boscolo Collection.\n* Une mutuelle d’entreprise attractive.\n\n**Conditions :**\n\n* Lieu : Lyon (69) – Présentiel.\n* Contrat : CDI à temps plein, 39 heures hebdomadaires.\n* Repos : 2 jours de repos consécutifs par semaine.\n* Prise de poste : Dès que possible.\n* Rémunération : 2 320,27 € bruts mensuels, hors indemnités compensatrices de nourriture.\n\nVous souhaitez rejoindre une maison où l’excellence du service, l’expérience client et l’hospitalité italienne prennent tout leur sens ? Rejoignez Boscolo Collection et participez au développement du Boscolo Hôtel & Spa Lyon 5★.\n\nRémunération : 2 320,00€ par mois\n\nAvantages :\n\n* Prise en charge du transport quotidien\n\nLieu du poste : En présentiel",
       "url": "https://fr.indeed.com/viewjob?jk=39301d8def7db27b",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1276,12 +1275,12 @@
       "salaire": "2300.0",
       "description": "Responsable de salle et chef de rang de la salle de 32 couvert – La Mère Cottivet\n\n**Lieu :** 58 rue Mercière, Lyon (Le phare de la tradition)\n\n**Contrat :** Celui des passionnés qui n'ont pas froid aux yeux.\n\n**Le Pitch :**\n\nVous ne postulez pas pour un simple restaurant, vous devenez le gardien d'un héritage : celui des **Mères Lyonnaises**, ces premières \"Boss\" de la gastronomie qui dirigeaient leurs maisons d'une main de fer dans un gant de velours.\n\nAu 58 rue Mercière, le trottoir est une scène et chaque service est une performance.\n\n**Votre Mission (si vous avez la \"gueule bien pendue\") :**\n\n* **Être l'Âme du 58 :** Vous accueillez les Gones et les Fenottes avec un sourire \"grand comme ça\". Votre objectif ? Faire entrer le flux de la rue avec humour et bienveillance.\n* **Chef d'Orchestre 7j/7 :** On est ouvert tous les jours, alors il faut une équipe soudée et un planning réglé comme du papier à musique. Vous motivez la troupe pour que le Tempo de rotation soit une danse, pas une course.\n* **Gardien du \"Carnet Cottivet\" :** On cherche quelqu'un qui veut faire évoluer le lieu. Stratégie digitale, réseaux sociaux, évolution de la carte, ... Vous êtes le moteur du changement, toujours avec la \"lucidité claire comme du Beaujolais\".\n* **Sérieux sans se prendre au sérieux :** Vous gérez les crises (le Rush) avec calme, quitte à offrir un petit verre sur le trottoir pour détendre l'atmosphère si ça bouchonne.\n\n**Le Profil Idéal :**\n\n* La restauration est avant tout un plaisir.\n* Vous savez parler aux clients comme aux grands bourgeois, en imposant le respect avec répartie.\n* Vous êtes capable de vendre \"l'immersion\" à la table 0 (celle près des fourneaux) en faisant croire aux clients qu'ils vont devoir tirer leur propre bière.\n* Vous maîtrisez les outils modernes (Zenchef, tablettes) sans jamais oublier de lever le nez pour regarder votre salle.\n\n**Pourquoi nous rejoindre ?**\n\nParce qu'ici, on cultive l'indépendance et le travail bien fait. Parce que notre devise est claire : **\"Au travail on fait ce qu'on peut, mais à table on se force !\"**\n\n**Responsabilités**\n\n* Accueillir les clients et s'assurer de leur satisfaction tout au long de leur expérience\n* Motiver l’équipe pour optimiser la performance et le service\n* Collaborer avec la cuisine pour assurer une préparation des aliments conforme aux standards de qualité\n* Gérer les réservations et organiser les événements\n* Assurer le respect des normes d'hygiène et de sécurité alimentaire\n\nSi vous êtes motivé(e) par le challenge d’un environnement dynamique et que vous souhaitez contribuer à l’excellence du service, nous serions ravis de vous accueillir au sein de notre équipe.\n\nType d'emploi : Temps plein, CDI\n\nRémunération : 2 300,00€ à 2 800,00€ par mois\n\nAvantages :\n\n* Prise en charge du transport quotidien\n* Restaurant d'entreprise\n\nExpérience:\n\n* Chef de rang: 3 ans (Optionnel)\n\nLangue:\n\n* Anglais (Requis)\n* Italien (Optionnel)\n* Espagnol (Optionnel)\n\nPermis/certification:\n\n* Permis d'exploitation (Optionnel)\n* Hygiène-alimentaire (Optionnel)\n\nLieu du poste : En présentiel",
       "url": "https://fr.indeed.com/viewjob?jk=d0209915c1a3d625",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1293,12 +1292,12 @@
       "salaire": "2292.94",
       "description": "### **À propos de nous**\n\n**Connaissez-vous le Novotel & l'Ibis Styles Lyon Bron Eurexpo ?**\n\nPlus qu’un hôtel, nous proposons un véritable lieu de vie tendance et cosy pour les familles, un concept de restauration locale et de qualité, des espaces de travail et des salles de réunions rénovées et modulables à la demande du client.\n\nNous vous formons et vous accompagnons au quotidien pour répondre à vos attentes et celles de nos clients. Rejoindre notre hôtel, c’est aussi l’opportunité de rejoindre le groupe Grape Hospitality, fort d’un réseau de plus de 80 hôtels et d’une soixantaine de restaurants en France et en Europe animé par les valeurs d’innovation, de bien-être au travail et de développement durable.\n\n### **Mission**\n\nQU'ATTENDONS NOUS DE VOUS ?\n\nLes tendances clients changent plus vite que les saisons, mais notre mission reste immuable : leur offrir une expérience tout simplement inoubliable ! Pour relever ce défi, nous avons besoin de véritables STARS… et devinez quoi ? C’est VOUS que nous cherchons !\n\n**Vous serez notre maestro du petit-déjeuner, de 6h00 à midi : réapprovisionner le buffet, accueillir nos clients avec le sourire, débarrasser, effectuer la plonge, le nettoyage… bref, faire en sorte que tout roule comme sur des roulettes. Pour la suite de votre mission, c'est par ici ! Rendez-vous au Gourmet Bron pour le service du midi :**\n\n* Chouchouter nos clients, leur offrir un moment de pur plaisir, d’émotion et de partage. Un service fluide, sans fausse note, qui les fera revenir encore et encore.\n* Conseillez nos clients dans leurs choix grâce à votre mémoire d’éléphant. La carte et ses produits n’ont aucun secret pour vous.\n* Organisez votre rang avec efficacité et travaillez de concert avec les commis de restaurant.\n* Contribuez activement à la formation des commis de restaurant.\n* Collaborez avec l’ensemble de l’équipe de restaurant. L’entraide est plus qu’un mot pour vous, c’est un réel état d’esprit.\n* Réalisez des ventes additionnelles tout en étant à l’écoute des attentes de nos clients.\n* Portez les engagements de votre établissement en matière de RSE et les partagez avec nos clients.\n* Appliquez avec précision l’ensemble des procédures existantes ; pour ce faire, vous utilisez l’intégralité des outils mis à votre disposition.\n* Maitrisez les techniques de salle, de caisse et les mettez chaque jour en oeuvre avec brio.\n\n### **Profil**\n\n**QUELS SONT VOS TALENTS ?**\n\nVous êtes …\n\n* Si souriant(e) et si positif(ve) que vous embarquez clients et collaborateurs avec naturel, dans le plaisir d’être ensemble.\n* Attentif(ve) aux détails et faites preuve d’initiatives pour offrir aux clients une expérience unique.\n* Doté(e) d’un esprit commerçant et vendeur.\n* Organisé(e) et vous avez un sens de l’anticipation sans faille.\n* Vous êtes en mesure de tenir une conversation en Anglais.\n* Vous avez déjà exercé ces talents et compétences dans votre parcours professionnel.\n\nNOS PETITS + RIEN QUE POUR VOUS :\n\n* Un engagement clair : un week-end de repos par mois, pour souffler et profiter.\n* Une mutuelle familiale au top, qui couvre tout le monde (petite ou grande tribu).\n* Un remboursement mensuel à hauteur de 50% pour votre abonnement transports en commun si vous les emprunter pour votre rendre chez nous.\n* Massage Amma Assis (approximativement une fois par mois).\n\n... Et plein d’autres surprises qui vous attendent !\n\n**Envie de briller au sein d’une équipe qui valorise votre talent et votre personnalité ? N’attendez plus, votre place est ici !**",
       "url": "https://fr.indeed.com/viewjob?jk=f74a8a3d69ae07b9",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1310,12 +1309,12 @@
       "salaire": "",
       "description": "Acteur de référence d’envergure internationale, **GL events** est présent sur les trois grands marchés de l’événementiel. Congrès, conventions, événements culturels, sportifs ou politiques, salons professionnels et grand public, le Groupe accompagne entreprises, institutions et collectivités pour imaginer, produire et accueillir des événements partout dans le monde. Créé à Lyon il y a plus de 45 ans et présent dans plus de 20 pays, il est animé par près de 6 500 collaborateurs !\n\n**SIRHA FOOD**, marque de GL events, est un média global dédié à l’univers du Food Service et de l’hospitalité. Sa mission : inspirer, décrypter les tendances et accompagner les professionnels comme le grand public dans un secteur en constante évolution. Elle regroupe des événements majeurs (Sirha Lyon, Sirha Bake & Snack, Sirha Arabia, Sirha Méditerranée, Sirha Omnivore, SMAHRT Toulouse) ainsi que des concours de référence (Bocuse d’Or, Coupe du Monde de la Boulangerie, Coupe du Monde de la Pâtisserie).\n\n  \n  \n\n**Poste:**\n----------\n\nLa Coupe du Monde de la Pâtisserie existe depuis 1989. Elle comprend une finale mondiale à Lyon, cinq sélections continentales (Europe, Amériques, Moyen-Orient, Asie-Pacifique, Afrique) et deux sélections nationales (France, Arabie saoudite).\n\nRattaché(e) à la responsable de l’équipe Concours, vous pilotez les projets de la Coupe du Monde de la Pâtisserie, de leur cadrage à leur bilan. Vous en garantissez la réussite opérationnelle, sportive et financière, en fédérant les équipes internes, les instances du concours et les partenaires internationaux.\n\nResponsable de vos projets de bout en bout, vous décidez et arbitrez sur l’opérationnel, la logistique et le planning, dans le cadre du budget et des orientations validés.\n\n* Gérer le projet : fixer les objectifs et les étapes de chaque éditionen collaboration avec le CIO, tenir le planning, construire et suivre le budget, puis dresser le bilan.\n* Animer l’équipe projet : coordonner la communication, les partenariats, la production et les services supports, et encadrer les stagiaires et renforts.\n* Préparer la logistique : définir les besoins techniques avec la production et valider les solutions proposées.\n* Accompagner les équipes en compétition, de leur qualification à la finale : inscriptions, besoins techniques, logistique et informations pratiques.\n* Organiser les épreuves : piloter les règlements, coordonner les jurys et veiller au bon déroulement du concours.\n* Piloter les sélections avec les comités locaux et les villes hôtes, dans le respect du cadre du concours.\n* Faire vivre le réseau : animer les comités du concours et entretenir les relations avec les chefs, les clubs, les organisations professionnelles et les partenaires.\n* Faire évoluer le concours : suivre les tendances, proposer de nouveaux projets et valider les contenus avec la communication.\n\nVous prêtez aussi ponctuellement main-forte aux équipes d’autres événements Sirha Food, selon un planning défini à l’avance avec vous.\n\n  \n\n**Profil:**\n-----------\n\n* Expérience confirmée en gestion de projets événementiels (3 à 5 ans minimum), idéalement dans un environnement international.\n* Maîtrise de la conduite de projet de bout en bout : cadrage, planification, pilotage budgétaire et gestion des risques.\n* Leadership transversal : capacité à fédérer, décider, arbitrer et négocier avec des interlocuteurs variés, sans lien hiérarchique.\n* Rigueur, sens de l’anticipation, aisance et adaptabilité relationnelle, y compris avec des interlocuteurs de haut niveau (chefs, instances, villes hôtes).\n* Anglais courant indispensable ; une autre langue est un plus.\nUne appétence pour la gastronomie, la pâtisserie et l’univers des concours professionnels est appréciée, sans constituer un prérequis.  \n\n  \n\n**Autres informations:**\n------------------------\n\n**Prise de poste :** mi-janvier 2027\n\n**Déplacements :** réguliers, en France et à l’international\n\nAvantages: Aide au transport domicile-travail, Tickets restaurant  \nRémunération supplémentaire: Plan de participation aux bénéfices",
       "url": "https://fr.indeed.com/viewjob?jk=de6a65d1ac5b9122",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1332,8 +1331,26 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 1,
+      "first_seen": "2026-12-26"
+    },
+    {
+      "source": "France Travail",
+      "id": "0075665",
+      "titre": "Directeur Adjoint de Restauration H/F",
+      "entreprise": "",
+      "ville": "69 - Lyon",
+      "contrat": "CDI",
+      "salaire": "",
+      "description": "En tant que Directeur Adjoint, tu es le binôme avec le Directeur de restaurant, son bras droit au sein du restaurant. Ton objectif ? Faire grandir l'équipe, garantir une qualité de service dans le respect des règles d'hygiène, assurer la sécurité et contribuer au bon fonctionnement opérationnel et humain du restaurant.\n\nRôle dans l'équipe\n\n* Véritable coach sur le terrain, tu accompagnes au quotidien les équipes pour que chaque service soit un match réussi.\n* Tu es le bras droit du directeur, garant du bon déroulement des opérations et de la satisfaction de nos clients.\n* Tu assures que chacun joue à son meilleur niveau : formation, motivation, ambiance.\n* Tu interviens là où il faut, quand il faut, pour orchestrer la salle, la cuisine ou le Drive,\n* Tu contribue à la réussite du restaurant en m'impliquant aussi bien sur les aspects humains qu'opérationnels.\n\nCe que l'équipe t'apporte\n\n* Des valeurs solides : Respect, entraide, inclusion et esprit d'équipe sont au cœur de notre fonctionnement.\n* Un collectif sur lequel tu peux compter : Une équipe soudée qui avance ensemble et célèbre chaque réussite.\n* Des responsabilités progressives : Tu es accompagné(e) dans ma montée en compétences, avec un vrai soutien au quotidien.\n* Un environnement stimulant : Chaque journée est différente, rythmée par des défis humains, opérationnels et stratégiques.\n\nTon profil\n\n* Tu justifie d'au moins 3 années d'expérience dans l'encadrement en restauration rapide.\n* Tu es un manager reconnu pour ta capacité à fédérer, accompagner et faire progresser tes équipes.\n* Tu apprecie le terrain et les environnements où le rythme est soutenu\n\nLieu du poste : En présentiel",
+      "url": "https://candidat.francetravail.fr/offres/recherche/detail/0075665",
+      "date": "2026-12-25",
+      "domaine": "RESTO",
+      "email_contact": "",
+      "niveau": 2,
+      "raison": "Restauration / evenementiel / accueil",
+      "jours_anciennete": 1,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1349,7 +1366,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 0,
+      "jours_anciennete": 1,
       "first_seen": "2026-12-25"
     },
     {
@@ -1367,8 +1384,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1385,8 +1402,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1403,8 +1420,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1421,8 +1438,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1439,8 +1456,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1457,8 +1474,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 2,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 3,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1474,7 +1491,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 2,
+      "jours_anciennete": 3,
       "first_seen": "2026-12-23"
     },
     {
@@ -1492,8 +1509,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1510,8 +1527,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1528,8 +1545,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1546,8 +1563,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1564,8 +1581,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1582,8 +1599,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1600,8 +1617,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1618,7 +1635,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 3,
+      "jours_anciennete": 4,
       "first_seen": "2026-12-24"
     },
     {
@@ -1635,7 +1652,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 3,
+      "jours_anciennete": 4,
       "first_seen": "2026-12-22"
     },
     {
@@ -1652,7 +1669,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 3,
+      "jours_anciennete": 4,
       "first_seen": "2026-12-22"
     },
     {
@@ -1669,7 +1686,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 3,
+      "jours_anciennete": 4,
       "first_seen": "2026-12-22"
     },
     {
@@ -1687,8 +1704,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1705,8 +1722,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1723,8 +1740,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1740,7 +1757,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 4,
+      "jours_anciennete": 5,
       "first_seen": "2026-12-21"
     },
     {
@@ -1757,7 +1774,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 5,
+      "jours_anciennete": 6,
       "first_seen": "2026-12-20"
     },
     {
@@ -1774,7 +1791,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 5,
+      "jours_anciennete": 6,
       "first_seen": "2026-12-20"
     },
     {
@@ -1792,8 +1809,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1810,8 +1827,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1828,8 +1845,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1846,8 +1863,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 6,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 7,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -1863,7 +1880,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -1880,7 +1897,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -1897,7 +1914,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -1914,7 +1931,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -1932,8 +1949,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1950,8 +1967,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1968,8 +1985,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -1986,8 +2003,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2004,26 +2021,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
-    },
-    {
-      "source": "France Travail",
-      "id": "9911586",
-      "titre": "Directeur Adjoint de Restauration H/F",
-      "entreprise": "",
-      "ville": "69 - Lyon",
-      "contrat": "CDI",
-      "salaire": "",
-      "description": "En tant que Directeur Adjoint, tu es le binôme avec le Directeur de restaurant, son bras droit au sein du restaurant. Ton objectif ? Faire grandir l'équipe, garantir une qualité de service dans le respect des règles d'hygiène, assurer la sécurité et contribuer au bon fonctionnement opérationnel et humain du restaurant.\n\nRôle dans l'équipe\n\n* Véritable coach sur le terrain, tu accompagnes au quotidien les équipes pour que chaque service soit un match réussi.\n* Tu es le bras droit du directeur, garant du bon déroulement des opérations et de la satisfaction de nos clients.\n* Tu assures que chacun joue à son meilleur niveau : formation, motivation, ambiance.\n* Tu interviens là où il faut, quand il faut, pour orchestrer la salle, la cuisine ou le Drive,\n* Tu contribue à la réussite du restaurant en m'impliquant aussi bien sur les aspects humains qu'opérationnels.\n\nCe que l'équipe t'apporte\n\n* Des valeurs solides : Respect, entraide, inclusion et esprit d'équipe sont au cœur de notre fonctionnement.\n* Un collectif sur lequel tu peux compter : Une équipe soudée qui avance ensemble et célèbre chaque réussite.\n* Des responsabilités progressives : Tu es accompagné(e) dans ma montée en compétences, avec un vrai soutien au quotidien.\n* Un environnement stimulant : Chaque journée est différente, rythmée par des défis humains, opérationnels et stratégiques.\n\nTon profil\n\n* Tu justifie d'au moins 3 années d'expérience dans l'encadrement en restauration rapide.\n* Tu es un manager reconnu pour ta capacité à fédérer, accompagner et faire progresser tes équipes.\n* Tu apprecie le terrain et les environnements où le rythme est soutenu\n\nLieu du poste : En présentiel",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9911586",
-      "date": "2026-12-18",
-      "domaine": "RESTO",
-      "email_contact": "",
-      "niveau": 2,
-      "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-24"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -2039,7 +2038,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-18"
     },
     {
@@ -2056,7 +2055,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-18"
     },
     {
@@ -2073,7 +2072,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-18"
     },
     {
@@ -2090,7 +2089,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-18"
     },
     {
@@ -2108,8 +2107,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2126,8 +2125,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2144,8 +2143,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2162,8 +2161,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2180,8 +2179,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2198,8 +2197,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2216,8 +2215,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2234,7 +2233,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-24"
     },
     {
@@ -2251,7 +2250,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-17"
     },
     {
@@ -2268,7 +2267,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-17"
     },
     {
@@ -2285,7 +2284,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-17"
     },
     {
@@ -2303,8 +2302,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2321,8 +2320,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2339,8 +2338,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2357,8 +2356,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2375,8 +2374,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2393,7 +2392,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 9,
+      "jours_anciennete": 10,
       "first_seen": "2026-12-18"
     },
     {
@@ -2410,7 +2409,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 9,
+      "jours_anciennete": 10,
       "first_seen": "2026-12-16"
     },
     {
@@ -2428,8 +2427,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2446,8 +2445,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2464,8 +2463,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2482,8 +2481,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2500,8 +2499,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2518,8 +2517,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2536,8 +2535,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2554,8 +2553,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2572,8 +2571,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2590,7 +2589,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-21"
     },
     {
@@ -2608,7 +2607,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-17"
     },
     {
@@ -2625,7 +2624,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-15"
     },
     {
@@ -2642,7 +2641,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-15"
     },
     {
@@ -2659,7 +2658,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-15"
     },
     {
@@ -2677,8 +2676,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 11,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 12,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -2695,7 +2694,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-17"
     },
     {
@@ -2712,7 +2711,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-14"
     },
     {
@@ -2729,7 +2728,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-14"
     },
     {
@@ -2746,7 +2745,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-14"
     },
     {
@@ -2763,7 +2762,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-14"
     },
     {
@@ -2781,8 +2780,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 12,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 13,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -2798,7 +2797,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2815,7 +2814,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2832,7 +2831,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2849,7 +2848,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2866,7 +2865,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2883,7 +2882,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2900,7 +2899,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2917,7 +2916,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2934,7 +2933,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2951,7 +2950,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -2969,7 +2968,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 13,
+      "jours_anciennete": 14,
       "first_seen": "2026-12-23"
     },
     {
@@ -2987,7 +2986,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 13,
+      "jours_anciennete": 14,
       "first_seen": "2026-12-21"
     },
     {
@@ -3005,7 +3004,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 13,
+      "jours_anciennete": 14,
       "first_seen": "2026-12-15"
     },
     {
@@ -3022,7 +3021,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 13,
+      "jours_anciennete": 14,
       "first_seen": "2026-12-12"
     },
     {
@@ -3040,8 +3039,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 14,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 15,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3058,8 +3057,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 14,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 15,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3076,8 +3075,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 14,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 15,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3094,7 +3093,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-18"
     },
     {
@@ -3112,7 +3111,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-18"
     },
     {
@@ -3129,7 +3128,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -3146,7 +3145,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -3163,7 +3162,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -3180,7 +3179,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -3197,7 +3196,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -3214,7 +3213,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -3232,8 +3231,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3250,8 +3249,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3268,8 +3267,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3286,8 +3285,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3304,7 +3303,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-23"
     },
     {
@@ -3322,7 +3321,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-22"
     },
     {
@@ -3340,7 +3339,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-21"
     },
     {
@@ -3358,7 +3357,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-18"
     },
     {
@@ -3376,7 +3375,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-18"
     },
     {
@@ -3393,7 +3392,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-10"
     },
     {
@@ -3410,7 +3409,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-10"
     },
     {
@@ -3427,7 +3426,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-10"
     },
     {
@@ -3445,7 +3444,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-16"
     },
     {
@@ -3462,7 +3461,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-09"
     },
     {
@@ -3480,8 +3479,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 17,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 18,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3498,7 +3497,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-11"
     },
     {
@@ -3515,7 +3514,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -3532,7 +3531,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -3549,7 +3548,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -3566,7 +3565,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -3583,7 +3582,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -3600,7 +3599,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -3618,8 +3617,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 18,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 19,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -3635,7 +3634,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 18,
+      "jours_anciennete": 19,
       "first_seen": "2026-12-07"
     },
     {
@@ -3652,7 +3651,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 18,
+      "jours_anciennete": 19,
       "first_seen": "2026-12-07"
     },
     {
@@ -3669,7 +3668,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 18,
+      "jours_anciennete": 19,
       "first_seen": "2026-12-07"
     },
     {
@@ -3687,7 +3686,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-22"
     },
     {
@@ -3704,7 +3703,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "BIM/Revit dans titre",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3721,7 +3720,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3738,7 +3737,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3755,7 +3754,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3772,7 +3771,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3789,7 +3788,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3806,7 +3805,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3823,7 +3822,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3840,7 +3839,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -3858,8 +3857,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 20,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 21,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3876,8 +3875,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 20,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 21,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -3893,7 +3892,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 20,
+      "jours_anciennete": 21,
       "first_seen": "2026-12-05"
     },
     {
@@ -3910,7 +3909,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 20,
+      "jours_anciennete": 21,
       "first_seen": "2026-12-05"
     },
     {
@@ -3928,8 +3927,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3946,8 +3945,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3964,8 +3963,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -3982,8 +3981,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4000,8 +3999,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4018,7 +4017,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-24"
     },
     {
@@ -4036,7 +4035,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-22"
     },
     {
@@ -4054,7 +4053,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-21"
     },
     {
@@ -4072,7 +4071,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-16"
     },
     {
@@ -4089,7 +4088,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -4106,7 +4105,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -4123,7 +4122,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -4140,7 +4139,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -4157,7 +4156,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -4174,7 +4173,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -4192,8 +4191,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4210,8 +4209,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4228,8 +4227,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4246,8 +4245,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4264,8 +4263,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4282,8 +4281,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4300,8 +4299,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4318,8 +4317,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4336,8 +4335,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 23,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 24,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4354,8 +4353,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 23,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 24,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4372,7 +4371,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 23,
+      "jours_anciennete": 24,
       "first_seen": "2026-12-15"
     },
     {
@@ -4389,7 +4388,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 23,
+      "jours_anciennete": 24,
       "first_seen": "2026-12-02"
     },
     {
@@ -4407,8 +4406,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 24,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 25,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4425,8 +4424,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 24,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 25,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4443,8 +4442,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 24,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 25,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4461,8 +4460,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 24,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 25,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4479,8 +4478,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 24,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 25,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4497,7 +4496,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-20"
     },
     {
@@ -4515,7 +4514,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-18"
     },
     {
@@ -4532,7 +4531,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-01"
     },
     {
@@ -4549,7 +4548,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-01"
     },
     {
@@ -4566,7 +4565,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-01"
     },
     {
@@ -4584,8 +4583,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 25,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 26,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4602,7 +4601,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-12-23"
     },
     {
@@ -4620,7 +4619,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-12-15"
     },
     {
@@ -4638,7 +4637,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-12-03"
     },
     {
@@ -4655,7 +4654,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "BIM/Revit dans titre",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -4672,7 +4671,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "BIM/Revit dans titre",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -4689,7 +4688,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -4706,7 +4705,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -4723,7 +4722,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -4740,7 +4739,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -4758,8 +4757,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 26,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 27,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -4775,7 +4774,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 26,
+      "jours_anciennete": 27,
       "first_seen": "2026-11-29"
     },
     {
@@ -4792,7 +4791,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 26,
+      "jours_anciennete": 27,
       "first_seen": "2026-11-29"
     },
     {
@@ -4809,7 +4808,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 26,
+      "jours_anciennete": 27,
       "first_seen": "2026-11-29"
     },
     {
@@ -4827,8 +4826,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 27,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 28,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -4845,7 +4844,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-12-08"
     },
     {
@@ -4863,7 +4862,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-12-07"
     },
     {
@@ -4881,7 +4880,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-12-04"
     },
     {
@@ -4899,7 +4898,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-11-30"
     },
     {
@@ -4916,7 +4915,7 @@
       "domaine": "BIM",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-11-28"
     },
     {
@@ -4933,7 +4932,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-11-28"
     },
     {
@@ -4951,7 +4950,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-11-28"
     },
     {
@@ -4968,7 +4967,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 27,
+      "jours_anciennete": 28,
       "first_seen": "2026-11-28"
     },
     {
@@ -4986,8 +4985,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 29,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5004,8 +5003,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 29,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5022,8 +5021,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 29,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5040,8 +5039,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 29,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5058,8 +5057,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 29,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5076,8 +5075,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 29,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5094,7 +5093,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
+      "jours_anciennete": 29,
       "first_seen": "2026-12-11"
     },
     {
@@ -5112,7 +5111,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
+      "jours_anciennete": 29,
       "first_seen": "2026-12-08"
     },
     {
@@ -5130,7 +5129,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 28,
+      "jours_anciennete": 29,
       "first_seen": "2026-12-07"
     },
     {
@@ -5147,7 +5146,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 28,
+      "jours_anciennete": 29,
       "first_seen": "2026-11-27"
     },
     {
@@ -5164,7 +5163,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 28,
+      "jours_anciennete": 29,
       "first_seen": "2026-11-27"
     },
     {
@@ -5182,7 +5181,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-12-25"
     },
     {
@@ -5200,7 +5199,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-12-16"
     },
     {
@@ -5218,7 +5217,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-12-03"
     },
     {
@@ -5235,7 +5234,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-11-26"
     },
     {
@@ -5252,7 +5251,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-11-26"
     },
     {
@@ -5269,7 +5268,7 @@
       "domaine": "RESTO",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-11-26"
     },
     {
@@ -5287,7 +5286,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-24"
     },
     {
@@ -5305,7 +5304,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-18"
     },
     {
@@ -5323,7 +5322,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-11"
     },
     {
@@ -5341,7 +5340,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-09"
     },
     {
@@ -5359,7 +5358,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-08"
     },
     {
@@ -5377,25 +5376,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-11-30"
-    },
-    {
-      "source": "Indeed",
-      "id": "fd13b18aada5",
-      "titre": "Barman (H/F)",
-      "entreprise": "POOISSONCHAT",
-      "ville": "Lyon, ARA, France",
-      "contrat": "nan",
-      "salaire": "1800.0",
-      "description": "Restaurant Poissonchat, dans le 9e Arrondissement de Lyon.\n\nPour notre Restaurant Bar Festif Nous recherchons un(e) **Barman**\n\n**Missions :**\n\nEn tant que Barman au sein de notre restaurant, vos missions seront :\n\n* Assurer une excellente exécution des cocktails\n* Préparer les cocktails selon les fiches techniques établies\n* Réaliser les différentes mises en place du bar\n* Fournir à nos clients un service rapide, souriant avec une attention particulière aux détails\n* Suivre l'état des stocks, identifier les besoins et savoir les communiquer à son manager\n* Connaître et promouvoir les spiritueux référencés à la carte afin de développer les ventes additionnelles\n* Connaissance parfaite des cocktails modernes classiques\n* Aisance dans l'exécution de techniques de mixologies (infusions, fatwash, garnish..)\n* Mettre à profit sa créativité pour proposer des cocktails du jour en concordance avec la marque\n\n**Profil recherché**\n\n* Respect et rigueur dans la gestion de son activité\n* Passion\n* Créativité et dynamisme\n* Proactivité\n* Autonomie\n* Curiosité\n* Esprit d’équipe\n* Très bonne communication\n* Minimum 1 an d'expérience en tant que barman dans un établissement similaire\n* Une mention complémentaire bar ou école de bar est un atout\n\nType d'emploi : CDI\n\nRémunération : 1 800,00€ à 2 200,00€ par mois\n\nLieu du poste : En présentiel",
-      "url": "https://fr.indeed.com/viewjob?jk=9a246607bfad43b9",
-      "date": "2026-11-25",
-      "domaine": "RESTO",
-      "niveau": 2,
-      "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 30,
-      "first_seen": "2026-11-25"
     },
     {
       "source": "France Travail",
@@ -5412,8 +5394,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 32,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5430,7 +5412,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-24"
     },
     {
@@ -5448,7 +5430,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-23"
     },
     {
@@ -5466,7 +5448,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-18"
     },
     {
@@ -5484,7 +5466,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-08"
     },
     {
@@ -5502,7 +5484,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-07"
     },
     {
@@ -5520,7 +5502,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-12-05"
     },
     {
@@ -5538,26 +5520,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 31,
+      "jours_anciennete": 32,
       "first_seen": "2026-11-27"
-    },
-    {
-      "source": "France Travail",
-      "id": "9139933",
-      "titre": "ALTERNANCE SERVEUR(EUSE) RESTAURANT TRADITIONNEL (H/F)",
-      "entreprise": "TKL FORMA",
-      "ville": "69 - Lyon 9e Arrondissement",
-      "contrat": "CDD - 12 Mois",
-      "salaire": "Mensuel de 600.0 Euros à 1800.0 Euros",
-      "description": "Offre d'Alternance - Apprenti(e) Serveur(euse) (H/F) Lieu : Lyon Contrat : Apprentissage Donnez du sens à votre avenir avec Auguste Académie. Nous recrutons pour un restaurant partenaire un(e) apprenti(e) serveur(se) souhaitant apprendre un métier concret dans un cadre formateur et dynamique. Vous serez intégré(e) à une équipe engagée, avec un réel accompagnement et une montée en compétences progressive. Vos missions - Préparer et organiser le service - Assurer la mise en place et la propreté du restaurant - Accueillir et conseiller les clients - Réaliser le service en salle (prise de commande, service, encaissement) - Travailler en coordination avec la cuisine - Appliquer les règles d'hygiène et de sécurité - Développer votre aisance relationnelle et votre autonomie Profil recherché - Motivé(e) et impliqué(e) - Sens du contact et esprit d'équipe - Envie d'apprendre un métier de terrain Aucune expérience exigée : votre motivation fait la différence. Ce que nous vous apportons - Une formation en alternance professionnalisante - Un suivi personnalisé - Une expérience concrète en restaurant - Des compétences solides en service et relation client Construisons ensemble votre avenir dans la restauration !\n  \n Débutants acceptés",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/9139933",
-      "date": "2026-11-24",
-      "domaine": "RESTO",
-      "email_contact": "",
-      "niveau": 2,
-      "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 31,
-      "first_seen": "2026-11-25"
     },
     {
       "source": "France Travail",
@@ -5574,7 +5538,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 32,
+      "jours_anciennete": 33,
       "first_seen": "2026-12-16"
     },
     {
@@ -5592,7 +5556,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 32,
+      "jours_anciennete": 33,
       "first_seen": "2026-12-15"
     },
     {
@@ -5610,7 +5574,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 34,
+      "jours_anciennete": 35,
       "first_seen": "2026-12-03"
     },
     {
@@ -5628,7 +5592,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 34,
+      "jours_anciennete": 35,
       "first_seen": "2026-11-30"
     },
     {
@@ -5646,7 +5610,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 34,
+      "jours_anciennete": 35,
       "first_seen": "2026-11-27"
     },
     {
@@ -5664,7 +5628,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 34,
+      "jours_anciennete": 35,
       "first_seen": "2026-11-26"
     },
     {
@@ -5682,7 +5646,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 35,
+      "jours_anciennete": 36,
       "first_seen": "2026-12-18"
     },
     {
@@ -5700,7 +5664,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 35,
+      "jours_anciennete": 36,
       "first_seen": "2026-12-18"
     },
     {
@@ -5718,7 +5682,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 35,
+      "jours_anciennete": 36,
       "first_seen": "2026-12-18"
     },
     {
@@ -5736,8 +5700,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 36,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 37,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5754,7 +5718,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 36,
+      "jours_anciennete": 37,
       "first_seen": "2026-12-10"
     },
     {
@@ -5772,8 +5736,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 38,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 39,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5790,7 +5754,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 38,
+      "jours_anciennete": 39,
       "first_seen": "2026-12-15"
     },
     {
@@ -5808,7 +5772,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 38,
+      "jours_anciennete": 39,
       "first_seen": "2026-12-11"
     },
     {
@@ -5826,8 +5790,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 39,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 40,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5844,7 +5808,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-23"
     },
     {
@@ -5862,7 +5826,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-16"
     },
     {
@@ -5880,7 +5844,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-15"
     },
     {
@@ -5898,7 +5862,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-07"
     },
     {
@@ -5916,8 +5880,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 41,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 42,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -5934,7 +5898,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 41,
+      "jours_anciennete": 42,
       "first_seen": "2026-12-22"
     },
     {
@@ -5952,7 +5916,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 41,
+      "jours_anciennete": 42,
       "first_seen": "2026-12-13"
     },
     {
@@ -5970,7 +5934,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 41,
+      "jours_anciennete": 42,
       "first_seen": "2026-12-09"
     },
     {
@@ -5988,7 +5952,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 41,
+      "jours_anciennete": 42,
       "first_seen": "2026-12-08"
     },
     {
@@ -6006,7 +5970,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 41,
+      "jours_anciennete": 42,
       "first_seen": "2026-11-28"
     },
     {
@@ -6024,8 +5988,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 42,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 43,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6042,7 +6006,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 42,
+      "jours_anciennete": 43,
       "first_seen": "2026-12-07"
     },
     {
@@ -6060,7 +6024,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 42,
+      "jours_anciennete": 43,
       "first_seen": "2026-11-27"
     },
     {
@@ -6078,8 +6042,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 44,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 45,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6096,7 +6060,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 45,
+      "jours_anciennete": 46,
       "first_seen": "2026-12-10"
     },
     {
@@ -6114,7 +6078,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 45,
+      "jours_anciennete": 46,
       "first_seen": "2026-12-01"
     },
     {
@@ -6132,7 +6096,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-06"
     },
     {
@@ -6150,7 +6114,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-06"
     },
     {
@@ -6168,7 +6132,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-01"
     },
     {
@@ -6186,7 +6150,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 50,
+      "jours_anciennete": 51,
       "first_seen": "2026-12-18"
     },
     {
@@ -6204,7 +6168,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 50,
+      "jours_anciennete": 51,
       "first_seen": "2026-12-07"
     },
     {
@@ -6222,7 +6186,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 50,
+      "jours_anciennete": 51,
       "first_seen": "2026-12-06"
     },
     {
@@ -6240,7 +6204,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 50,
+      "jours_anciennete": 51,
       "first_seen": "2026-12-03"
     },
     {
@@ -6258,7 +6222,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 50,
+      "jours_anciennete": 51,
       "first_seen": "2026-11-30"
     },
     {
@@ -6276,8 +6240,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 51,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 52,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6294,7 +6258,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 52,
+      "jours_anciennete": 53,
       "first_seen": "2026-12-04"
     },
     {
@@ -6312,7 +6276,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 52,
+      "jours_anciennete": 53,
       "first_seen": "2026-12-01"
     },
     {
@@ -6330,7 +6294,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 55,
+      "jours_anciennete": 56,
       "first_seen": "2026-12-01"
     },
     {
@@ -6348,7 +6312,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 56,
+      "jours_anciennete": 57,
       "first_seen": "2026-12-24"
     },
     {
@@ -6366,7 +6330,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 57,
+      "jours_anciennete": 58,
       "first_seen": "2026-12-17"
     },
     {
@@ -6384,8 +6348,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 58,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 59,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6402,26 +6366,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 58,
-      "first_seen": "2026-12-25"
-    },
-    {
-      "source": "France Travail",
-      "id": "8362624",
-      "titre": "Chef de production en restauration collective H/F",
-      "entreprise": "HOPITAL DE FOURVIERE",
-      "ville": "69 - Lyon 5e Arrondissement",
-      "contrat": "CDI",
-      "salaire": "",
-      "description": "Initiée par Madame Jeanne Garnier en 1842, l'action de l'Hôpital de Fourvière s'inscrit dans une tradition au service des plus démunis.\nUne équipe pluridisciplinaire de 300 salariés et de 40 bénévoles assure aujourd'hui la prise en charge et l'accompagnement des personnes âgées.\nÉtablissement ESPIC - Adhérent FEHAP\n\nSes Missions :\nRépondre aux problèmes de santé des personnes âgées en élaborant un projet personnalisé de soins\n- Mobiliser les capacités préservées\n- Favoriser le maintien à domicile\n- Accompagner les familles et les aidants\n- Orienter, si besoin, vers l'entrée en institution\n- Accueillir et participer à la formation des étudiants en santé\n\nUn rôle central :\n\n-Un parcours de soins intégré médecine et SMR\n-Une coordination d'accompagnement du domicile au domicile\n-Un établissement support de la filière gérontologique Rhône-Centre au service de la population \n\n        L'Hôpital de Fourvière est un établissement de santé privé d'intérêt collectif (ESPIC) reconnu pour son expertise en gériatrie. Depuis plus de 180 ans, nous accompagnons les personnes âgées dans une démarche de soins alliant qualité, humanité et innovation. \nAu sein d'un établissement à taille humaine réunissant plus de 300 professionnels, nous plaçons le respect, la solidarité et le travail d'équipe au coeur de notre engagement. \nLe service restauration est à la recherche d'un Chef de Production H/F dans le cadre d'un CDI à pourvoir immédiatement. Rattaché au Responsable Restauration, et au sein d'une équipe composée de 15 personnes vous assurez l'organisation, la coordination et le pilotage de la production culinaire de l'établissement. \nVous garantissez la qualité des prestations servies aux patients et professionnels tout en veillant au respect des normes d'hygiène, de sécurité alimentaire et des objectifs de performance du service. Véritable manager de proximité, vous animez les équipes de production et contribuez à l'amélioration continue de l'organisation de la cuisine. \nVos principales activités : \n- Piloter la production des repas en assurant l'organisation des équipes, la conformité des préparations et le respect des délais. \n- Encadrer et animer l'équipe de production en organisant l'activité, en développant les compétences et en favorisant la cohésion d'équipe. \n- Coordonner les commandes, les réceptions et la gestion des stocks dans une logique d'optimisation et de maîtrise des coûts. \n- Assurer le respect des procédures HACCP en matière d'hygiène et de sécurité.\n  \n Formation : \n- CAP/BEP Cuisine minimum. \n- Bac Professionnel Cuisine, BTS Management en Hôtellerie-Restauration ou diplôme équivalent apprécié. \n- Formation HACCP souhaitée. \nExpérience : \n- Expérience significative en restauration collective, médico-sociale ou hospitalière. \n- Expérience réussie dans l'encadrement d'équipe et l'organisation de la production. \n- La connaissance du secteur sanitaire ou médico-social constitue un atout. \nCompétences techniques :\n- Maîtrise des techniques culinaires et de la production en volume. \n- Connaissance des régimes alimentaires et des textures modifiées. \n- Maîtrise des normes HACCP et de la réglementation en restauration collective. \n- Capacité à piloter une activité de production et à gérer les priorités. \n- Bonne maîtrise des outils informatiques de suivi de production. \nQualités personnelles : Leadership et sens de l'organisation, Rigueur et esprit d'analyse, Capacité à fédérer et accompagner une équipe, Réactivité et gestion du stress, Sens du service et de la qualité, Force de proposition et esprit d'amélioration continue. Conditions : \n- CDI à pourvoir à temps plein \n- Prise de poste : dès que possible \n- Horaires de travail continus : 7-15h avec un week-end sur deux ou trois travaillé en fonction des besoins du service. \n- Rémunération attractive avec reprise d'ancienneté (Fourchette entre 26 et 30kEUR) \nAvantages : \n- Panier repas d'une valeur de 5,45EUR par jour travaillé \n- Comité Social et Économique attractif \n- Participation aux frais de transport à 50%/3 parkings gratuits sur site \n- Consultation d'osthéopathie gratuites",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8362624",
-      "date": "2026-10-28",
-      "domaine": "RESTO",
-      "email_contact": "",
-      "niveau": 2,
-      "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 58,
-      "first_seen": "2026-11-25"
+      "jours_anciennete": 59,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6438,8 +6384,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 59,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 60,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6456,8 +6402,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "BIM/Revit dans titre",
-      "jours_anciennete": 63,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 64,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6474,8 +6420,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 70,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 71,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6492,7 +6438,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 70,
+      "jours_anciennete": 71,
       "first_seen": "2026-11-28"
     },
     {
@@ -6510,7 +6456,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 71,
+      "jours_anciennete": 72,
       "first_seen": "2026-12-11"
     },
     {
@@ -6528,7 +6474,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 77,
+      "jours_anciennete": 78,
       "first_seen": "2026-11-26"
     },
     {
@@ -6546,7 +6492,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 79,
+      "jours_anciennete": 80,
       "first_seen": "2026-12-04"
     },
     {
@@ -6564,7 +6510,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 80,
+      "jours_anciennete": 81,
       "first_seen": "2026-12-02"
     },
     {
@@ -6582,7 +6528,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 91,
+      "jours_anciennete": 92,
       "first_seen": "2026-12-02"
     },
     {
@@ -6600,7 +6546,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 105,
+      "jours_anciennete": 106,
       "first_seen": "2026-12-10"
     },
     {
@@ -6618,8 +6564,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 106,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 107,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6636,8 +6582,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 112,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 113,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6654,7 +6600,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Metier proche (bureau etudes / CVC / DAO)",
-      "jours_anciennete": 112,
+      "jours_anciennete": 113,
       "first_seen": "2026-12-04"
     },
     {
@@ -6672,7 +6618,7 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 133,
+      "jours_anciennete": 134,
       "first_seen": "2026-12-15"
     },
     {
@@ -6690,8 +6636,8 @@
       "email_contact": "",
       "niveau": 2,
       "raison": "Restauration / evenementiel / accueil",
-      "jours_anciennete": 210,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 211,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -6703,12 +6649,12 @@
       "salaire": "41000.0",
       "description": "* Nucléaire\n* CDI / Ingénierie / Technique\n* Lyon\n* France\n* 22/12/26\n* Sur site\n* 35 000 - 41 000 €/an\n\n  \n\nA propos d’Assystem\n-------------------\n\nTrouver des solutions au dérèglement climatique est la priorité du 21ème siècle, et implique de switcher à l’énergie bas-carbone. Chez Assystem, on s’est donc donné pour mission d’accélérer la transition énergétique partout dans le monde. Et pour y parvenir, nos 7500 Switchers couplent leur expertise historique en ingénierie et en management de projet aux technologies digitales.\n\n  \n\nPrésent dans 12 pays (Europe, Moyen-Orient, Asie), nous travaillons sur la production et la distribution d’électricité bas-carbone, à travers le développement des énergies nucléaires et renouvelables. Nous participons également à la modernisation des réseaux électriques et l’électrification des usages, à travers l’hydrogène pour décarboner les secteurs des transports et de l’industrie.\n\n**Description du Poste**\n------------------------\n\n**Vos missions**\n\n* Modifier et mettre à jour les maquettes numériques afin d’intégrer les ouvertures temporaires et permanentes dans les structures des bâtiments.\n* Participer à l’optimisation et à la mutualisation des ouvertures et des réseaux, en tenant compte des contraintes techniques des différentes disciplines.\n* Réaliser des calculs ponctuels de résistance des structures en béton armé afin de justifier les modifications envisagées.\n* Collaborer étroitement avec les différents métiers du projet (BIM, Layout, électricité, fluides) pour garantir la cohérence des études et des interfaces techniques.\n* Contribuer à la coordination technique et à la résolution des problématiques d’intégration rencontrées au cours des études.\n\n**Profil**\n----------\n\n**Qualifications :**\n\nVous êtes diplômé(e) d’une formation **Bac+5 en Génie Civil, Structures ou équivalent**, avec une spécialisation nucléaire.\n\nVous disposez d’une **première expérience en bureau d’études génie civil**, notamment en modélisation ou en justification technique des structures.\n\n**Vos atouts pour réussir :**\n\n* Une expérience en construction ou en coordination Tous Corps d’État (TCE) serait appréciée.\n* Des connaissances en **analyse sismique ou en calcul par éléments finis** constituent un véritable plus.\n* Une connaissance des pratiques et référentiels de l’environnement US serait un atout supplémentaire.\n* Un niveau d’**anglais professionnel** est requis ; la maîtrise de l’italien serait appréciée.\n* Vous maîtrisez les outils bureautiques (Excel, Word, PowerPoint).\n  \n\nLe poste implique des déplacements occasionnels dans nos bureaux d’Avignon, dans le cadre des échanges et de la coordination des équipes projet.\n\nNous nous engageons au respect de l’égalité de traitement entre les candidats, et cultivons toutes les formes de diversité. Chez Assystem, seules les compétences comptent ! Si vous souhaitez porter à la connaissance d’Assystem une quelconque situation ou des besoins spécifiques, n’hésitez pas : vous serez accompagné(e) !",
       "url": "https://fr.indeed.com/viewjob?jk=193bf559cf78f3da",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -6720,12 +6666,12 @@
       "salaire": "nan",
       "description": "### **À propos de nous**\n\nsetec est un groupe d'ingénierie français, indépendant et pluridisciplinaire, reconnu pour la réalisation de projets complexes et innovants à travers le monde. Animés par l’esprit \"Ingénieurs et Citoyens\", passionnés par la technique, nos 4 200 collaboratrices et collaborateurs mobilisent chaque jour leurs compétences qu’ils mettent au service des clients et des projets.\n\nsetec its est spécialisée dans l’ingénierie de la mobilité et des transports urbains à l'échelle nationale et internationale.\n\nNous concevons et développons des services, systèmes et infrastructures de transport intelligents et conseillons nos clients sur leurs enjeux stratégiques de haut niveau technique.  \nNous accompagnons à 360° les autorités organisatrices de la mobilité et des transports, les collectivités territoriales, les financeurs, les constructeurs et industriels, … dans leurs projets de mobilité et de transport.\n\nDepuis notre création, nous n’avons eu de cesse d'innover : digitalisation des services (MaaS), décarbonation des mobilités, véhicules connectés et autonomes, ingénierie numérique (Simulations, BIM & 3D+, IA, …).\n  \nCette appétence pour l’innovation fait de notre entreprise un environnement où nos 220 collaborateurs sont libres d’oser.\n\nPour en savoir plus sur nous, nos missions et réalisations, visualisez notre vidéo de présentation : https://www.youtube.com/watch?v=gSAbnQX4RRI Grâce à nos métiers et expertises, nous contribuons ainsi à créer, au quotidien, une mobilité plus responsable.\n\nsetec est engagée en faveur de la Diversité et de l’Inclusion. Nous recrutons et reconnaissons tous les talents.\n\n### **Mission**\n\nAfin d’accompagner le développement de notre entreprise, nous sommes à la recherche d’un **Chef de Projets dans le domaine des courants faibles** appliqués aux réseaux de transports en commun.\n\nVous travaillerez au sein de notre activité de « système d’exploitation des réseaux de transport » qui intervient auprès de nos clients (autorités organisatrices de transports, exploitants de réseaux de transports, …) en expertise technique et en conduite de projets. Les collaborateurs de cette activité prennent en charge -de la conception au suivi de mise en œuvre- des missions en lien avec l’ensemble des équipements et systèmes nécessaires à l’exploitation des réseaux de transports et des mobilités urbaines (SAE, SIV, équipements courants faibles et télécoms, billettique, équipements de gestion de trafic/SLT, …). Rattaché à un directeur de projets vous interviendrez ainsi sur des projets liés aux différents modes de transports urbains (bus/BHNS, métro et tramway).\n\n**Vous serez ainsi amené à intervenir sur la conception et le suivi de déploiement de systèmes courants faibles tels que les SAEIV, la billettique, la vidéoprotection, les systèmes de télécommunication ou de radiocommunication, ...**\n\nEn pratique, dans le cadre de ces projets riches et stimulants, nous vous proposons de :\n\n* Porter les sujets techniques du projet en conception (études fonctionnelles et techniques, rédaction des pièces du marché, négociation avec les fournisseurs, suivi d’exécution, …)\n* Participer activement au management des projets :\n\no Pilotage financier, contractuel et planning du projet,\n\no Pilotage et animation de l’équipe projet (charge, priorités),\n\n* Participer au développement des activités de l’entreprise via des actions commerciales ;\n* Evoluer au sein d’une société et d’un groupe responsable, et relever les grands défis qui nous attendent en contribuant à construire les solutions de mobilités qui façonneront le monde de demain ;\n* Intégrer une organisation basée sur la proximité, au sein d’une structure à taille humaine, qui saura être présente et vous accompagner tout au long de votre parcours professionnel\n* Challenger votre quotidien, nourrir votre curiosité et faire une place à votre créativité en travaillant sur des projets toujours plus innovants\n\n*Poste en CDI basé à Lyon ou Paris, à pourvoir dès que possible.*\n\n*Télétravail possible 2 jours par semaine.*\n\n### **Profil**\n\n**Titulaire d’un diplôme d’ingénieur ou équivalent Bac+5,** vous possédez **au moins 10 ans d'expériences dans les courants faibles** que ce soit en AMOA, MOA ou MOE en bureau d'études, chez un industriel, un exploitant de réseau de transport ou une entité publique. Vous disposez d’une connaissance approfondie des systèmes dans le cadre de l’exploitation des réseaux de transport en commun et d’une bonne bonne maîtrise fonctionnelle et technique des **SAEIV**.\n\n**Dynamisme, proactivité, et organisation** sont autant de qualités que vous savez mettre au service de la polyvalence et qui vous permettent d’agir sur plusieurs fronts à la fois sans perdre de vue méthode et rigueur.\n\nGrâce à votre **esprit d’équipe et votre sens du relationnel**, vous vous intégrez rapidement au sein d’un collectif, vous aimez partager et travailler en collaboration avec vos collègues, clients et partenaires.",
       "url": "https://fr.indeed.com/viewjob?jk=e2f4cdde8569f568",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
       "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6742,8 +6688,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 0,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 1,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -6759,7 +6705,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 0,
+      "jours_anciennete": 1,
       "first_seen": "2026-12-25"
     },
     {
@@ -6776,7 +6722,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 0,
+      "jours_anciennete": 1,
       "first_seen": "2026-12-25"
     },
     {
@@ -6793,7 +6739,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 0,
+      "jours_anciennete": 1,
       "first_seen": "2026-12-25"
     },
     {
@@ -6811,8 +6757,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 1,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 2,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6829,8 +6775,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 2,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 3,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6847,8 +6793,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 2,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 3,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -6864,7 +6810,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 2,
+      "jours_anciennete": 3,
       "first_seen": "2026-12-23"
     },
     {
@@ -6882,8 +6828,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 3,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 4,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -6899,7 +6845,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 3,
+      "jours_anciennete": 4,
       "first_seen": "2026-12-22"
     },
     {
@@ -6917,8 +6863,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -6935,8 +6881,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 4,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 5,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -6952,7 +6898,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 4,
+      "jours_anciennete": 5,
       "first_seen": "2026-12-21"
     },
     {
@@ -6969,7 +6915,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 4,
+      "jours_anciennete": 5,
       "first_seen": "2026-12-21"
     },
     {
@@ -6986,7 +6932,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 5,
+      "jours_anciennete": 6,
       "first_seen": "2026-12-20"
     },
     {
@@ -7003,7 +6949,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 5,
+      "jours_anciennete": 6,
       "first_seen": "2026-12-20"
     },
     {
@@ -7020,7 +6966,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -7037,7 +6983,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -7054,7 +7000,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -7071,7 +7017,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -7088,7 +7034,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 6,
+      "jours_anciennete": 7,
       "first_seen": "2026-12-19"
     },
     {
@@ -7106,8 +7052,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7124,8 +7070,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7142,8 +7088,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7160,8 +7106,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 7,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 8,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -7177,7 +7123,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-18"
     },
     {
@@ -7194,7 +7140,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 7,
+      "jours_anciennete": 8,
       "first_seen": "2026-12-18"
     },
     {
@@ -7212,8 +7158,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 8,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 9,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -7229,7 +7175,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-17"
     },
     {
@@ -7246,7 +7192,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 8,
+      "jours_anciennete": 9,
       "first_seen": "2026-12-17"
     },
     {
@@ -7264,8 +7210,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7282,8 +7228,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7300,8 +7246,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 9,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 10,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7318,8 +7264,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7336,8 +7282,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 10,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 11,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -7353,7 +7299,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-15"
     },
     {
@@ -7370,7 +7316,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 10,
+      "jours_anciennete": 11,
       "first_seen": "2026-12-15"
     },
     {
@@ -7388,7 +7334,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 11,
+      "jours_anciennete": 12,
       "first_seen": "2026-12-15"
     },
     {
@@ -7406,8 +7352,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 12,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 13,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7424,8 +7370,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 12,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 13,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7442,7 +7388,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 12,
+      "jours_anciennete": 13,
       "first_seen": "2026-12-13"
     },
     {
@@ -7460,8 +7406,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 13,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 14,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7478,7 +7424,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 13,
+      "jours_anciennete": 14,
       "first_seen": "2026-12-23"
     },
     {
@@ -7496,8 +7442,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 14,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 15,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7514,8 +7460,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 14,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 15,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7532,7 +7478,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-21"
     },
     {
@@ -7549,7 +7495,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 14,
+      "jours_anciennete": 15,
       "first_seen": "2026-12-11"
     },
     {
@@ -7567,8 +7513,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7585,8 +7531,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 15,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 16,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7603,7 +7549,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-11"
     },
     {
@@ -7621,7 +7567,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 15,
+      "jours_anciennete": 16,
       "first_seen": "2026-12-11"
     },
     {
@@ -7639,8 +7585,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 17,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7657,8 +7603,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 17,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7675,8 +7621,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 17,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7693,8 +7639,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 17,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7711,7 +7657,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-24"
     },
     {
@@ -7729,7 +7675,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-16"
     },
     {
@@ -7747,7 +7693,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 16,
+      "jours_anciennete": 17,
       "first_seen": "2026-12-14"
     },
     {
@@ -7765,8 +7711,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 17,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 18,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7783,8 +7729,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 17,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 18,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -7800,7 +7746,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 17,
+      "jours_anciennete": 18,
       "first_seen": "2026-12-08"
     },
     {
@@ -7818,8 +7764,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 18,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 19,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7836,8 +7782,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 18,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 19,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -7853,7 +7799,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 19,
+      "jours_anciennete": 20,
       "first_seen": "2026-12-06"
     },
     {
@@ -7871,8 +7817,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 20,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 21,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -7888,7 +7834,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 20,
+      "jours_anciennete": 21,
       "first_seen": "2026-12-05"
     },
     {
@@ -7905,7 +7851,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 20,
+      "jours_anciennete": 21,
       "first_seen": "2026-12-05"
     },
     {
@@ -7923,8 +7869,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 21,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 22,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -7941,7 +7887,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-09"
     },
     {
@@ -7959,7 +7905,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-07"
     },
     {
@@ -7976,7 +7922,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -7993,7 +7939,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -8010,7 +7956,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 21,
+      "jours_anciennete": 22,
       "first_seen": "2026-12-04"
     },
     {
@@ -8028,8 +7974,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8046,8 +7992,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 22,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 23,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8064,7 +8010,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 22,
+      "jours_anciennete": 23,
       "first_seen": "2026-12-23"
     },
     {
@@ -8082,8 +8028,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 24,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 25,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8100,7 +8046,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-16"
     },
     {
@@ -8118,7 +8064,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-08"
     },
     {
@@ -8135,7 +8081,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 24,
+      "jours_anciennete": 25,
       "first_seen": "2026-12-01"
     },
     {
@@ -8153,8 +8099,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 25,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 26,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8171,8 +8117,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 25,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 26,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "Indeed",
@@ -8188,7 +8134,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -8205,7 +8151,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 25,
+      "jours_anciennete": 26,
       "first_seen": "2026-11-30"
     },
     {
@@ -8222,7 +8168,7 @@
       "domaine": "BIM",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 26,
+      "jours_anciennete": 27,
       "first_seen": "2026-11-29"
     },
     {
@@ -8239,7 +8185,7 @@
       "domaine": "RESTO",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 26,
+      "jours_anciennete": 27,
       "first_seen": "2026-11-29"
     },
     {
@@ -8257,7 +8203,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 29,
+      "jours_anciennete": 30,
       "first_seen": "2026-12-09"
     },
     {
@@ -8275,8 +8221,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 30,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 31,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8293,7 +8239,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-22"
     },
     {
@@ -8311,7 +8257,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 30,
+      "jours_anciennete": 31,
       "first_seen": "2026-12-02"
     },
     {
@@ -8329,7 +8275,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 32,
+      "jours_anciennete": 33,
       "first_seen": "2026-12-23"
     },
     {
@@ -8347,7 +8293,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 32,
+      "jours_anciennete": 33,
       "first_seen": "2026-12-21"
     },
     {
@@ -8365,8 +8311,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 34,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 35,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8383,7 +8329,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 34,
+      "jours_anciennete": 35,
       "first_seen": "2026-12-10"
     },
     {
@@ -8401,8 +8347,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 35,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 36,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8419,7 +8365,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 35,
+      "jours_anciennete": 36,
       "first_seen": "2026-12-19"
     },
     {
@@ -8437,7 +8383,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 35,
+      "jours_anciennete": 36,
       "first_seen": "2026-11-27"
     },
     {
@@ -8455,8 +8401,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 36,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 37,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8473,7 +8419,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 36,
+      "jours_anciennete": 37,
       "first_seen": "2026-12-19"
     },
     {
@@ -8491,7 +8437,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 36,
+      "jours_anciennete": 37,
       "first_seen": "2026-12-17"
     },
     {
@@ -8509,7 +8455,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 36,
+      "jours_anciennete": 37,
       "first_seen": "2026-12-09"
     },
     {
@@ -8527,7 +8473,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 38,
+      "jours_anciennete": 39,
       "first_seen": "2026-12-18"
     },
     {
@@ -8545,7 +8491,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 38,
+      "jours_anciennete": 39,
       "first_seen": "2026-11-26"
     },
     {
@@ -8563,7 +8509,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-23"
     },
     {
@@ -8581,7 +8527,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 39,
+      "jours_anciennete": 40,
       "first_seen": "2026-12-16"
     },
     {
@@ -8599,7 +8545,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 42,
+      "jours_anciennete": 43,
       "first_seen": "2026-11-28"
     },
     {
@@ -8617,26 +8563,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 43,
+      "jours_anciennete": 44,
       "first_seen": "2026-12-04"
-    },
-    {
-      "source": "France Travail",
-      "id": "8765566",
-      "titre": "Macon N3P2 (H/F)",
-      "entreprise": "",
-      "ville": "69 - Dardilly",
-      "contrat": "Intérim - 1 Mois",
-      "salaire": "",
-      "description": "L'agence Interaction LYON BTP recrute pour le compte de son client, une entreprise spécialisée dans le secteur du BTP, un(e) Maçon(ne) H/F dans le cadre d'une mission d'intérim.\nVous intégrerez une entreprise reconnue pour son savoir-faire dans les travaux de construction et de rénovation, au sein d'un environnement professionnel et dynamique.\nVotre mission\nEn tant que Maçon(ne), vous intervenez sur différents chantiers de construction et de rénovation afin de réaliser les travaux de maçonnerie nécessaires à la réalisation et à la solidité des ouvrages.\nVos principales missions :\n- Réaliser les travaux de maçonnerie générale sur des chantiers neufs ou en rénovation.\n- Préparer les supports et réaliser les fondations, dalles, chapes et ouvrages en béton.\n- Monter des murs et cloisons en parpaings, briques ou autres matériaux.\n- Effectuer les travaux de coffrage, ferraillage et coulage de béton.\n- Réaliser les ouvertures, reprises et réparations de maçonnerie.\n- Préparer et appliquer les mortiers et différents matériaux nécessaires aux travaux.\n- Contrôler la qualité et la conformité des ouvrages réalisés.\n- Respecter les plans, les consignes de chantier et les règles de sécurité.\n- Maintenir un espace de travail propre et sécurisé.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/8765566",
-      "date": "2026-11-12",
-      "domaine": "BIM",
-      "email_contact": "",
-      "niveau": 3,
-      "raison": "Profil transferable",
-      "jours_anciennete": 43,
-      "first_seen": "2026-11-25"
     },
     {
       "source": "France Travail",
@@ -8653,7 +8581,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 44,
+      "jours_anciennete": 45,
       "first_seen": "2026-11-26"
     },
     {
@@ -8671,7 +8599,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 46,
+      "jours_anciennete": 47,
       "first_seen": "2026-12-02"
     },
     {
@@ -8689,7 +8617,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 48,
+      "jours_anciennete": 49,
       "first_seen": "2026-12-16"
     },
     {
@@ -8707,7 +8635,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-07"
     },
     {
@@ -8725,7 +8653,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-05"
     },
     {
@@ -8743,7 +8671,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 49,
+      "jours_anciennete": 50,
       "first_seen": "2026-12-03"
     },
     {
@@ -8761,7 +8689,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 51,
+      "jours_anciennete": 52,
       "first_seen": "2026-12-06"
     },
     {
@@ -8779,7 +8707,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 52,
+      "jours_anciennete": 53,
       "first_seen": "2026-12-02"
     },
     {
@@ -8797,44 +8725,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 57,
+      "jours_anciennete": 58,
       "first_seen": "2026-11-26"
-    },
-    {
-      "source": "France Travail",
-      "id": "215TCWD",
-      "titre": "Chef de Projets Etudes Structure (H/F)",
-      "entreprise": "CAP INGELEC",
-      "ville": "69 - Lyon 1er Arrondissement",
-      "contrat": "CDI",
-      "salaire": "",
-      "description": "Dans un contexte de croissance et de structuration autour de nos grands projets de bâtiments industriels en Contractant Général, nous recherchons un(e) Chef de Projets Etudes Structure pour intégrer notre agence de Bordeaux.\n\nSous la responsabilité du Responsable de Pôle Structure et intervenant en autonomie de l'expression des besoins jusqu'à la réception des ouvrages, vous pilotez les études de conception, assurez la passation avec les équipes travaux et accompagnez le suivi technique pendant les phases de construction. Vous êtes garant(e) du suivi financier de votre lot lors des phases d'études.\n\nPlus précisément, vos missions principales seront :\n\n * Concevoir des solutions techniques optimisées (Dimensionnement des installations techniques, rédaction des pièces écrites.),\n * Superviser la production graphique (plans, schémas) en lien avec les équipes Études & BIM,\n * Consulter, analyser et challenger les offres des entreprises,\n * Être garant des choix techniques réalisés pour votre discipline,\n * Animer les réunions techniques et accompagner au suivi de la bonne exécution des travaux sur le chantier,\n * Participer aux phases de commissioning et réaliser les opérations préalables à la réception.\n\n\nDiplômé(e) d'une formation Ingénieur avec une spécialisation en Génie Civil ou équivalent, vous avez à minima 5 ans d'expérience en conception de projets de bâtiments ou d'installations industrielles. Reconnu(e) pour votre capacité à fédérer les équipes opérationnelles, vous faites preuve d'un bon esprit de synthèse, de qualités relationnelles fortes et d'adaptabilité.\n\nPouvant être amené(e) à intervenir en phase travaux, vous êtes ouvert(e) à des déplacements ponctuels.\n\nEnvie de relever des défis techniques d'envergure ? Postulez dès maintenant !\n\nCAP INGELEC s'engage en faveur de l'inclusion, de l'égalité hommes-femmes et de l'emploi des personnes en situation de handicap. Convaincus que la diversité est une richesse, nous garantissons un processus de recrutement inclusif et un cadre de travail accessible à toutes et tous.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215TCWD",
-      "date": "2026-10-28",
-      "domaine": "BIM",
-      "email_contact": "",
-      "niveau": 3,
-      "raison": "Profil transferable",
-      "jours_anciennete": 58,
-      "first_seen": "2026-11-25"
-    },
-    {
-      "source": "France Travail",
-      "id": "215TCTB",
-      "titre": "Chef de Projets VRD (H/F)",
-      "entreprise": "CAP INGELEC",
-      "ville": "69 - Lyon 1er Arrondissement",
-      "contrat": "CDI",
-      "salaire": "",
-      "description": "Dans un contexte de croissance et de structuration autour de nos grands projets de bâtiments industriels en Contractant Général, nous recherchons un(e) Chef de Projets Etudes VRD pour notre agence de Bordeaux.\n\nSous la responsabilité du Responsable de Département Ingénierie Bâtiment, et intervenant en autonomie de l'expression des besoins jusqu'à la réception des ouvrages, vous pilotez les études de conception sur le lot VRD, assurez la passation avec les équipes travaux et accompagnez le suivi technique pendant les phases de construction. Vous êtes garant du suivi financier de votre lot lors des phases d'études.\n\nPlus précisément, vos missions principales seront :\n\n * Concevoir des solutions techniques optimisées (Dimensionnement des installations techniques, rédaction des pièces écrites.),\n * Superviser la production graphique (plans, schémas) en lien avec les équipes Études & BIM,\n * Consulter, analyser et challenger les offres des entreprises,\n * Être garant des choix techniques réalisés pour votre discipline,\n * Animer les réunions techniques et accompagner au suivi de la bonne exécution des travaux sur le chantier,\n * Participer aux phases de commissioning et réaliser les opérations préalables à la réception.\n\n\nDiplômé(e) d'une formation Ingénieur avec une spécialisation en travaux publics ou en génie civil, vous avez à minima 8 ans d'expérience en conception de projets de bâtiments ou d'installations industrielles sur le lot VRD.\n\nReconnu(e) pour votre capacité à fédérer les équipes opérationnelles, vous faites preuve d'un bon esprit de synthèse, de qualités relationnelles fortes et d'adaptabilité.\n\nEnvie de relever des défis techniques d'envergure ? Postulez dès maintenant !\n\nCAP INGELEC s'engage en faveur de l'inclusion, de l'égalité hommes-femmes et de l'emploi des personnes en situation de handicap. Convaincus que la diversité est une richesse, nous garantissons un processus de recrutement inclusif et un cadre de travail accessible à toutes et tous.",
-      "url": "https://candidat.francetravail.fr/offres/recherche/detail/215TCTB",
-      "date": "2026-10-28",
-      "domaine": "BIM",
-      "email_contact": "",
-      "niveau": 3,
-      "raison": "Profil transferable",
-      "jours_anciennete": 58,
-      "first_seen": "2026-11-25"
     },
     {
       "source": "France Travail",
@@ -8851,8 +8743,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 63,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 64,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8869,7 +8761,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 64,
+      "jours_anciennete": 65,
       "first_seen": "2026-12-01"
     },
     {
@@ -8887,7 +8779,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 71,
+      "jours_anciennete": 72,
       "first_seen": "2026-12-21"
     },
     {
@@ -8905,7 +8797,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 71,
+      "jours_anciennete": 72,
       "first_seen": "2026-11-27"
     },
     {
@@ -8923,7 +8815,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 77,
+      "jours_anciennete": 78,
       "first_seen": "2026-12-03"
     },
     {
@@ -8941,8 +8833,8 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 149,
-      "first_seen": "2026-12-25"
+      "jours_anciennete": 150,
+      "first_seen": "2026-12-26"
     },
     {
       "source": "France Travail",
@@ -8959,7 +8851,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 158,
+      "jours_anciennete": 159,
       "first_seen": "2026-12-23"
     },
     {
@@ -8977,7 +8869,7 @@
       "email_contact": "",
       "niveau": 3,
       "raison": "Profil transferable",
-      "jours_anciennete": 190,
+      "jours_anciennete": 191,
       "first_seen": "2026-11-28"
     }
   ]
