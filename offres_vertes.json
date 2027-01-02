@@ -1,5 +1,5 @@
 {
-  "generated_at": "02/01/2027 07:02",
+  "generated_at": "02/01/2027 18:06",
   "total": 472,
   "vertes": 358,
   "bleues": 114,
@@ -1199,6 +1199,23 @@
       "raison": "BIM/Revit dans titre · CDI",
       "jours_anciennete": 85,
       "first_seen": "2026-12-15"
+    },
+    {
+      "source": "Indeed",
+      "id": "3f6703a68713",
+      "titre": "Agent de service hôtelier - Serveur H/F",
+      "entreprise": "COLISEE",
+      "ville": "Belmont-d'Azergues, ARA, France",
+      "contrat": "fulltime",
+      "salaire": "2200.0",
+      "description": "**Description de l'entreprise**\n\n*Le poste se situe à Charnay En Beaujolais (69) et non à Charnay les Macon (71). Il est impératif d'être véhiculé.*\n\n**Notre établissement :**\n\nRejoignez l'équipe des Collines dorées !\n\nLes résidents sont au cœur de notre métier. Nous portons une attention particulière à leur qualité de vie, et à la bientraitance.\n\nNotre établissement fait partie du groupe Colisée. Nous sommes situés à 12km de Villefranche sur Saône et à 24km de Lyon.\n\n **Description du poste**\n\n**Le poste d'Agent de service hôtelier :**\n\nVos principales missions seront :\n\n* Réaliser le service du petit déjeuner en chambre, puis du déjeuner et du diner en salle de restauration\n* Assurer le nettoyage de la salle de restauration\n* Faire la plonge\n* Promouvoir la bientraitance\n\n**Les avantages :**\n\n* **Possibilité de formation diplômantes et de VAE en interne**\n* Travail en binôme systématique\n* La prime SEGUR\n* Travail en 10h avec un roulement fixe\n* Des formations en internes diplômantes au besoin\n* Reprise d'ancienneté\n* Déjeuner offert car vous faites partie de l'équipe de restauration\n\n**Poste à pourvoir dès que possible.**\n\n **Qualifications**\n\nUne première expérience en EHPAD ou au service dans un restaurant traditionnel / collectivité est un plus non négligeable.\n\n **Informations supplémentaires**\n\nTous nos postes sont ouverts aux personnes en situation de handicap. Parce que la diversité est une force, Colisée s'engage dans l'inclusion et la non-discrimination pour garantir l'égalité des chances.",
+      "url": "https://fr.indeed.com/viewjob?jk=96a3378998e9da12",
+      "date": "2027-01-02",
+      "domaine": "RESTO",
+      "niveau": 2,
+      "raison": "Serveur/se / chef de rang",
+      "jours_anciennete": 0,
+      "first_seen": "2027-01-02"
     },
     {
       "source": "Indeed",
@@ -4045,23 +4062,6 @@
       "raison": "Restauration / evenementiel / accueil",
       "jours_anciennete": 26,
       "first_seen": "2026-12-30"
-    },
-    {
-      "source": "Indeed",
-      "id": "a663e7e487a3",
-      "titre": "Agent de service hôtelier - Serveur H/F",
-      "entreprise": "COLISEE",
-      "ville": "Belmont-d'Azergues, ARA, France",
-      "contrat": "fulltime",
-      "salaire": "2150.0",
-      "description": "**Description de l'entreprise**\n\n*Le poste se situe à Charnay En Beaujolais (69) et non à Charnay les Macon (71). Il est impératif d'être véhiculé.*\n\n**Notre établissement :**\n\nRejoignez l'équipe des Collines dorées !\n\nLes résidents sont au cœur de notre métier. Nous portons une attention particulière à leur qualité de vie, et à la bientraitance.\n\nNotre établissement fait partie du groupe Colisée. Nous sommes situés à 12km de Villefranche sur Saône et à 24km de Lyon.\n\n **Description du poste**\n\n**Le poste d'Agent de service hôtelier :**\n\nVos principales missions seront :\n\n* Réaliser le service du petit déjeuner en chambre, puis du déjeuner et du diner en salle de restauration\n* Assurer le nettoyage de la salle de restauration\n* Faire la plonge\n* Promouvoir la bientraitance\n\n**Les avantages :**\n\n* **Possibilité de formation diplômantes et de VAE en interne**\n* Travail en binôme systématique\n* La prime SEGUR\n* Travail en 10h avec un roulement fixe\n* Des formations en internes diplômantes au besoin\n* Reprise d'ancienneté\n* Déjeuner offert car vous faites partie de l'équipe de restauration\n\n**Poste à pourvoir dès que possible.**\n\n **Qualifications**\n\nUne première expérience en EHPAD ou au service dans un restaurant traditionnel / collectivité est un plus non négligeable.\n\n **Informations supplémentaires**\n\nTous nos postes sont ouverts aux personnes en situation de handicap. Parce que la diversité est une force, Colisée s'engage dans l'inclusion et la non-discrimination pour garantir l'égalité des chances.",
-      "url": "https://fr.indeed.com/viewjob?jk=503fd512d986680b",
-      "date": "2026-12-07",
-      "domaine": "RESTO",
-      "niveau": 2,
-      "raison": "Serveur/se / chef de rang",
-      "jours_anciennete": 26,
-      "first_seen": "2026-12-07"
     },
     {
       "source": "Indeed",
